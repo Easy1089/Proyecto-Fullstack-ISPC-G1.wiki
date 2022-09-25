@@ -7,6 +7,7 @@
 Topic | Description
 -- | --
 [Team](./01-Team)  | Descripción del grupo, repositorios, mail actualizados
+[Planning](./05-plan)| Resumen de Planning
 [Sprint 0](./02-Sprint0)| Resumen de lo realizado en el Sprint 0
 [Sprint 1](./03-Sprint1) | Resumen de lo realizado en el Sprint 1
 [Sprint 2](./03-Sprint2) | Resumen de lo realizado en el Sprint 2

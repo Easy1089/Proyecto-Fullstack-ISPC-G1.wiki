@@ -1,4 +1,9 @@
 
+
+|Nombre y Apellido  | email  |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+
 Nombre	Fabiola Benitez
 Rol	Scrum Master, Analista, diseñador y programador
 Categoría Profesional	Informática

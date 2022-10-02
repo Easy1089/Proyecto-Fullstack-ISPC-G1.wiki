@@ -8,6 +8,7 @@
 * Se genero sitemap tentativo del proyecto.
 * Se realizo division de equipos de tres integrantes para asignacion de tareas en el resto de los sprint. 
 * Se creo el respositorio del proyecto en Github.
+* Registrar la Especificación de Requerimientos mediante la documentación IEEE830
 
 Proximos pasos:
 

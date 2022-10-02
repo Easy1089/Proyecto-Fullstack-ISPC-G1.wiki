@@ -1,12 +1,13 @@
-Sprint 0
+# Sprint 0
+***
 
-Sprint goal Generar la documentacion para el proyecto solicitado:
-Se genero Product Backlog.
-Se genero tablero Kanban con definicion de tareas para desarrollar en el sprint proximo.
-Se genero wiki del proyecto en el respositorio del proyecto en Github.
-Se genero sitemap tentativo del proyecto.
-Se realizo division de equipos de tres integrantes para asignacion de tareas en el resto de los sprint. 
-Se creo el respositorio del proyecto en Github.
+**Sprint goal** Generar la documentacion para el proyecto solicitado:
+* Se genero Product Backlog.
+*  Se genero tablero Kanban con definicion de tareas para desarrollar en el sprint proximo.
+* Se genero wiki del proyecto en el respositorio del proyecto en Github.
+* Se genero sitemap tentativo del proyecto.
+* Se realizo division de equipos de tres integrantes para asignacion de tareas en el resto de los sprint. 
+* Se creo el respositorio del proyecto en Github.
 
 Proximos pasos:
 

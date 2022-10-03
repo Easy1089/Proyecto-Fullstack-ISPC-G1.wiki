@@ -7,3 +7,4 @@ Sprint goal Generar landing page y dashboard para el proyecto
 1. Diseño de formularios alta de usuarios, login y reset de clave
 1. Definicion de imagenes, fuentes y estilos para el diseño de landing page y dasboard.
 1. Subida de codigo realizado al Github
+1. Desarrollo de header, body y footer.

@@ -1,1 +1,9 @@
 # Sprint 1 * Fecha Inicio = 03/10/2022 -  Fecha de Fin = 17/10/2022
+
+Sprint goal Generar landing page y dashboard para el proyecto
+
+1. Desarrollo de mockup para la landing page
+1. Desarrollo de mockup para el dashboard
+1. Diseño de formularios alta de usuarios, login y reset de clave
+1. Definicion de imagenes, fuentes y estilos para el diseño de landing page y dasboard.
+1. Subida de codigo realizado al Github

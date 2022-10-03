@@ -1,4 +1,4 @@
-
+Integrantes del grupo 9 - Proyecto sistema de gestion de stock de vinoteca
 
 |Nombre y Apellido:  Fabiola Benitez| 
 | --------------------------------- | 

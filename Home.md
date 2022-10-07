@@ -13,7 +13,7 @@ Topic | Description
 [Sprint 2](./05-Sprint2) | Resumen de lo realizado en el Sprint 2
 [Daily](./06-Daily)| Resumen de Daily
 [Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 0
-[Github](./00-git)| Descripcion de branches individuales y contenido trabajado
+[Github](./08-git)| Descripcion de lo realizado en Git
 
 </body>
 </html>

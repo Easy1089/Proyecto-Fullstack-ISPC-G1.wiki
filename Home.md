@@ -12,8 +12,7 @@ Topic | Description
 [Sprint 1](./04-Sprint1) | Resumen de lo realizado en el Sprint 1
 [Sprint 2](./05-Sprint2) | Resumen de lo realizado en el Sprint 2
 [Daily](./06-Daily)| Resumen de Daily
-[Retro](./00-Retro)| Retrospectiva de los Sprint 0 y 1
-[Etica](./00-etica)| Etica resumen de la situación planteada como ejercicio
+[Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 0
 [Github](./00-git)| Descripcion de branches individuales y contenido trabajado
 
 </body>

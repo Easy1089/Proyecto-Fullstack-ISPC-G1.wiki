@@ -23,8 +23,13 @@ Daily 1:
 1. Mockup de landing page
 1. Mockup de formularios de alta de usuario, login y reset de clave
 1. Diagramacion de secciones de landing page y links
+1. Codificacion de landing page en boostrap.
+1. Subida de codigo a repositorio remoto de Git.
 
 Daily 2:
+1. Generacion de documentacion para aplicativo. ( DER, Diagrama de objetos, MVC basado en tkinter)
+1. Desarrollo de codigo de prueba del aplicativo para visualizar funcionamiento de tkinter.
+1. Subida de documentacion a repositorio remoto.
 
 
 # Sprint 2

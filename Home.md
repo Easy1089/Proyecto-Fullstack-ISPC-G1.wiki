@@ -12,7 +12,7 @@ Topic | Description
 [Sprint 1](./04-Sprint1) | Resumen de lo realizado en el Sprint 1
 [Sprint 2](./05-Sprint2) | Resumen de lo realizado en el Sprint 2
 [Daily](./06-Daily)| Resumen de Daily
-[Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 0
+[Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 
 [Github](./08-git)| Descripcion de lo realizado en Git
 
 </body>

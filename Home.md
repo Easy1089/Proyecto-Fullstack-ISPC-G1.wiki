@@ -12,7 +12,7 @@ Topic | Description
 [Sprint 2](./05-Sprint2) | Resumen de lo realizado en el Sprint 2
 [Daily](./06-Daily)| Resumen de Daily
 [Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 2
-[Wordpress](./08-wp)| Descripcion de lo realizado para el Sitio Institucional
+[Wordpress](./08-Wordpress)| Descripcion de lo realizado para el Sitio Institucional
 
 </body>
 </html>

@@ -14,3 +14,4 @@ Proximos pasos:
 
 Se generaron tareas desde el tablero Kanban para realizar el sprint 1, desarrollo del front end de la landing page y el dashboard del proyecto.
 
+Repositorio Github: https://github.com/Easy1089/Proyecto-Fullstack-ISPC-G1

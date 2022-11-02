@@ -44,12 +44,18 @@ Plan de Accion
 # Retro Sprint 2
 
 Que salio bien?
-
-
+Se logro realizar el sitio funcional en boostrap con JS implementado.
+Se logro realizar el sitio institucional en wordpress, pero debido a cambios en los requerimientos del mismo, se debe realizar el sitio nuevamente y 
+colocar las opciones de requerimientos solicitadas.
+Se pudo subir a github los cambios realizados mediante link de issues con branch y pull request.
+Se subio el front end a hosting para su visualizacion on line.
 
 Que podemos mejorar?
 
-
+1. Aprender a delegar tareas, comprender que el proyecto es colectivo.
+1. La colaboración de todo el equipo de trabajo, mayor participacion a la hora de exponer el trabajo realizado.
+1. Comprender que los requirimientos y los sprint son cambiantes en el periodo de tiempo que estan vigente, provocando
+organizaciones y actividades a ultimo momento, lo cual genera frustracion. 
 
 Plan de Accion
 1. Sostener comunicacion a traves de los canales habilitados.

@@ -11,3 +11,5 @@ Sprint goal Generar landing page y modelado de aspectos del aplicativo para el p
 1. Desarrollo de Der para bases de datos
 1. Diagrama de objetos y clases.
 1. Definicion de MCV basado en Tkinter para python.
+
+Repositorio en Github:  https://github.com/Easy1089/Proyecto-Fullstack-ISPC-G1

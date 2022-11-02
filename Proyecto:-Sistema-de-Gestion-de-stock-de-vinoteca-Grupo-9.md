@@ -2,8 +2,6 @@
 <body>
 
 # Indice
-
-
 Topic | Description
 -- | --
 [Team](./01-Team)  | Integrantes del grupo 

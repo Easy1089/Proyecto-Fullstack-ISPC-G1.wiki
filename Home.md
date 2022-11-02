@@ -13,6 +13,6 @@ Topic | Description
 [Daily](./06-Daily)| Resumen de Daily
 [Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 2
 [Wordpress](./08-Wordpress)| Descripcion de lo realizado para el Sitio Institucional
-
+[Link video](./09-video)| Link a video de presentacion de todo el proyecto. 
 </body>
 </html>

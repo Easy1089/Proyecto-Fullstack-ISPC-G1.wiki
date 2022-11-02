@@ -12,4 +12,11 @@ Sprint goal Generar landing page y modelado de aspectos del aplicativo para el p
 1. Diagrama de objetos y clases.
 1. Definicion de MCV basado en Tkinter para python.
 
+Proximos pasos:
+
+Se generaron tareas desde el tablero Kanban para realizar el sprint 1, desarrollo del front end de la landing page y el dashboard del proyecto.
+Generacion de US, Issues, milestones para los proximos sprint de trabajo. Participacion registrada del grupo en github. 
+Actualizacion de documentacion, wiki y respositorio. 
+
+
 Repositorio en Github:  https://github.com/Easy1089/Proyecto-Fullstack-ISPC-G1

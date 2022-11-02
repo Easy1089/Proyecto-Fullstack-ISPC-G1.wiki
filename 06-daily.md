@@ -34,4 +34,28 @@ Daily 2:
 
 # Sprint 2
 Fecha Inicio = 17/10/2022 -  Fecha de Fin = 14/11/2022
-1. Pendiente cuando se active el sprint.
+
+Daily 1:
+Desarrollo de script de creacion de BD y consultas solicitadas.
+Desarrollo de front end con funcionalidad en JS
+Desarrollo de CRUD en python con conexion a la base de datos.
+Desarrollo de aplicativo con Tkinter como Gui, con conexion a base de datos mas python. 
+
+
+Daily 2:
+
+Correcciones luego de la devolucion de sprint 0.
+Correcciones en sprint 1 luego de verificar requerimientos.
+Subida de sitio front end a hosting.
+Desarrollo de sitio en wordpress mas subida a hosting.
+Division de tareas de trabajo entre grupo de wordpress y grupo de front-end. 
+
+Revision de documentacion, issues y US en proyecto Kanban. 
+
+
+
+
+
+
+
+

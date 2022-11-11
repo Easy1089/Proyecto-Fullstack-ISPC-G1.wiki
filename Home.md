@@ -14,6 +14,5 @@ Topic | Description
 [Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 2
 [Wordpress](./08-Wordpress)| Descripcion de lo realizado para el Sitio Institucional
 [Link video](./09-video)| Link a video de presentacion de todo el proyecto. 
-[Landing Page Vinos](./10-boostrap)| Link de la pagina de boostrap del aplicativo Landing Vinos
 </body>
 </html>

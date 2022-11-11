@@ -1,3 +1,3 @@
 
 
-Link a pagina landingpage en boostrap:  https://landingpagevinos.dfrweb.com/#
+Proyecto Sistema de Gestion de Stock de Vinotecas - Grupo nro 9

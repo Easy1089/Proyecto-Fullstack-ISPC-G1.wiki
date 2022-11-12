@@ -13,6 +13,7 @@ Topic | Description
 [Daily](./06-Daily)| Resumen de Daily
 [Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 2
 [Frontend](./08-landing)| Descripcion de lo realizado para landing page del proyecto
-[Link video](./09-video)| Link a video de presentacion de todo el proyecto. 
+[Link Video](./09-video)| Link a video de presentacion de todo el proyecto. 
+[Link Sitio Wordpress](./09-wp)| Link a sitio de presentacion de todo el proyecto en Wordpress
 </body>
 </html>

@@ -14,6 +14,6 @@ Topic | Description
 [Retro](./07-Retro)| Retrospectiva de los Sprint 0, 1 y 2
 [Frontend](./08-landing)| Descripcion de lo realizado para landing page del proyecto
 [Link Video](./09-video)| Link a video de presentacion de todo el proyecto. 
-[Link Sitio Wordpress](./10-wp)| Link a sitio de presentacion de todo el proyecto en Wordpress
+[Link Sitio Institucional](./10-wordpress)| Link a sitio de presentacion de todo el proyecto en Wordpress
 </body>
 </html>
